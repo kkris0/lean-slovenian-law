@@ -1,0 +1,15 @@
+{
+  "acts": 3,
+  "articles": 11,
+  "repealed_articles": 1,
+  "live_articles": 10,
+  "defs": 2,
+  "internal_refs": 11,
+  "external_refs": 4,
+  "def_refs": 0,
+  "faults_internal": 1,
+  "faults_repealed_ref": 1,
+  "faults_external": 2,
+  "faults_defref": 0,
+  "shards": 1
+}

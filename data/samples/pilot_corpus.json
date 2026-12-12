@@ -1,0 +1,20 @@
+[
+  {
+    "sop": "1991-01-1409",
+    "acronym": "URS",
+    "title": "Ustava Republike Slovenije (pilotni vzorec)",
+    "content": "<h1>USTAVA REPUBLIKE SLOVENIJE</h1>\n<p>1. člen</p>\n<p>Slovenija je demokratična republika.</p>\n<p>2. člen</p>\n<p>Slovenija je pravna in socialna država.</p>\n<p>3. člen</p>\n<p>(1) Slovenija je država vseh svojih državljank in državljanov, ki temelji na trajni in neodtujljivi pravici slovenskega naroda do samoodločbe.</p>\n<p>(2) V Sloveniji ima oblast ljudstvo. Izvršuje jo neposredno in z volitvami v skladu z 2. členom tega akta.</p>\n<p>3.a člen</p>\n<p>(1) Slovenija lahko z mednarodno pogodbo prenese izvrševanje dela suverenih pravic na mednarodne organizacije ob spoštovanju načel iz prejšnjega člena.</p>\n"
+  },
+  {
+    "sop": "2013-01-0774",
+    "acronym": "ZDR-1",
+    "title": "Zakon o delovnih razmerjih (pilotni vzorec)",
+    "content": "<div><h2>Zakon o delovnih razmerjih (ZDR-1)</h2>\n<p>1. člen (vsebina zakona)</p>\n<p>(1) Ta zakon ureja delovna razmerja, ki se sklepajo s pogodbo o zaposlitvi med delavcem in delodajalcem.</p>\n<p>(2) Glede odškodninske odgovornosti se uporabljajo splošna pravila OZ, če ta zakon ne določa drugače.</p>\n<p>5. člen (opredelitev pojmov)</p>\n<p>(1) »delavec« je vsaka fizična oseba, ki je v delovnem razmerju na podlagi sklenjene pogodbe o zaposlitvi.</p>\n<p>(2) »delodajalec« je pravna ali fizična oseba, ki zaposluje delavca na podlagi pogodbe o zaposlitvi.</p>\n<p>12. člen (črtan)</p>\n<p>(črtan)</p>\n<p>15.a člen (dopustna izjema)</p>\n<p>(1) Delodajalec ravna v skladu s 5. členom tega zakona in spoštuje omejitve iz 1. člena.</p>\n<p>(2) Če pride do kršitve iz 12. člena tega zakona, se uporabi postopek po 99. členu tega zakona.</p>\n<p>(3) Pri nadzoru sodeluje inšpektorat po določbah ZUP in neindeksiranega predpisa ZNEOBS-9.</p>\n</div>"
+  },
+  {
+    "sop": "2008-01-2296",
+    "acronym": "OZ",
+    "title": "Obligacijski zakonik (pilotni vzorec)",
+    "content": "<p>1. člen</p>\n<p>(1) Ta zakonik vsebuje temeljna načela in splošna pravila za vsa obligacijska razmerja.</p>\n<p>2. člen</p>\n<p>(1) Udeleženci prosto urejajo obligacijska razmerja v okviru 1. člena in omejitev iz prejšnjega člena ter 3. člena.</p>\n<p>3. člen</p>\n<p>(1) Pri sklepanju pravnih poslov se upoštevajo načela iz 1. in 2. člena ter določbe ZDR-1, kjer gre za delovna razmerja.</p>\n"
+  }
+]

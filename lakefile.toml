@@ -1,0 +1,6 @@
+name = "lean-slovenian-law"
+version = "0.1.0"
+defaultTargets = ["SiLaw"]
+
+[[lean_lib]]
+name = "SiLaw"
